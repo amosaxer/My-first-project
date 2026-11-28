@@ -1,5 +1,4 @@
 # My-first-project
-# My-first-project
 
 A short description of what this project does.
 
